@@ -1,0 +1,30 @@
+PS C:\Users\saniy> cd C:\Users\saniy\l1-01-langchain-chatbot
+PS C:\Users\saniy\l1-01-langchain-chatbot> .\.venv\Scripts\Activate.ps1
+(.venv) PS C:\Users\saniy\l1-01-langchain-chatbot> python -m src.cli
+C:\Users\saniy\l1-01-langchain-chatbot\src\cli.py:9: LangChainDeprecationWarning: RunnableWithMessageHistory is deprecated. Use LangGraph's built-in persistence instead.
+  bot = ConversationalChatbot(settings)
+Chatbot ready | Session ID: session-fb4ea178
+Commands: /new (new session), /clear (clear memory), /exit (quit)
+
+You: hi my name is saniya tell me about programming
+C:\Users\saniy\l1-01-langchain-chatbot\src\memory.py:13: LangChainDeprecationWarning: The class `InMemoryChatMessageHistory` was deprecated in LangChain 1.6.4 and will be removed in 2.0.0 See the short-term memory documentation for recommended alternatives: https://docs.langchain.com/oss/python/langchain/short-term-memory
+  self._sessions[session_id] = InMemoryChatMessageHistory()
+Assistant: Hi Saniya!
+Programming is the process of telling a computer what to do by writing instructions in a language it can understand. Here’s a quick snapshot:
+
+| Topic | What it means | Why it matters |
+|-------|----------------|----------------|
+| **Programming languages** | Textual syntax (e.g., Python, Java, C++) that lets you write code | Different languages suit different tasks (web, mobile, systems, data science, etc.) |
+| **Core concepts** | Variables, data types, control flow (if/else, loops), functions, objects | These are the building blocks for any program |
+| **Development workflow** | Write → Test → Debug → Deploy | Ensures code works, is reliable, and can be reused |
+| **Tools** | IDEs (VS Code, PyCharm), version control (Git), package managers (pip, npm) | Make coding faster, safer, and collaborative |
+| **Career paths** | Front‑end, back‑end, full‑stack, data science, DevOps, embedded systems | Programming skills are in high demand across industries |
+
+If you’d like to dive deeper into any of these areas—or start a specific project—just let me know!
+
+You: Which of those two is better when a mobile app needs to fetch data from multiple related resources in a single request, and why?
+Assistant: I’m not sure which two options you’re comparing. Could you let me know what they are? That way I can give you the best recommendation.
+
+You: /exit
+Exiting chat.
+(.venv) PS C:\Users\saniy\l1-01-langchain-chatbot>
